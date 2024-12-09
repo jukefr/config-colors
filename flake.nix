@@ -13,7 +13,7 @@
         
         colorschemes = pkgs.stdenv.mkDerivation {
           name = "colorschemes";
-          version = "1.0.0";
+          version = "1.0.1";
 
           src = ./.;
 
@@ -39,8 +39,9 @@
               ${pkgs.pywal16}/bin/wal -i "$wallpaper" -ste
               
               mkdir -p "$out/share/colors/$name_without_ext"
+              mkdir -p "$out/share/wallpapers/$name_without_ext"
               cp -r $HOME/.cache/wal/. "$out/share/colors/$name_without_ext/"
-              cp "$wallpaper" "$out/share/wallpapers/$filename"
+              cp "$wallpaper" "$out/share/wallpapers/$name_without_ext/wallpaper.png"
             done
           '';
 
