@@ -7,7 +7,7 @@
 */
 
 * {{
-    font-family: "ComicShannsMono Nerd Font";
+    font-family: "ComicShannsMono Nerd Font" !important;
     /* font-style: italic; */
 
     /* *.background */
